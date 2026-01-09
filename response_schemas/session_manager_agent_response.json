@@ -1,0 +1,96 @@
+{
+  "agent_name": "Session Manager Agent",
+  "agent_id": "6961058d5e0239738a838be6",
+  "agent_purpose": "assistant",
+  "description": "Returns session management operations including save, list, load, and delete with session metadata and conversation history",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "operation": "string",
+      "session_data": {
+        "session_id": "string",
+        "session_name": "string",
+        "created_at": "string",
+        "updated_at": "string",
+        "message_count": "number",
+        "summary": "string"
+      },
+      "sessions_list": [
+        "any"
+      ],
+      "message": "string",
+      "conversation_history": [
+        {
+          "role": "string",
+          "content": "string",
+          "timestamp": "string"
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string",
+      "command_type": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "operation": "save",
+      "session_data": {
+        "session_id": "session_001",
+        "session_name": "auth-module-refactor",
+        "created_at": "2024-06-11T12:10:45Z",
+        "updated_at": "2024-06-11T12:10:45Z",
+        "message_count": 7,
+        "summary": "Discussion focused on refactoring the authentication module, including restructuring code for modularity, improving error handling, and updating dependencies. Approval for a new interface was recommended, and the implementation of comprehensive tests was suggested."
+      },
+      "sessions_list": [],
+      "message": "Session 'auth-module-refactor' saved successfully with a summary of the changes discussed.",
+      "conversation_history": [
+        {
+          "role": "user",
+          "content": "Save current session with name 'auth-module-refactor' and generate a summary of the changes discussed",
+          "timestamp": "2024-06-11T12:10:45Z"
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "Session Manager Agent",
+      "timestamp": "2024-06-11T12:10:45Z",
+      "command_type": "save"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-09T13:42:53.684887",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "operation": "save",
+      "session_data": {
+        "session_id": "session_001",
+        "session_name": "auth-module-refactor",
+        "created_at": "2024-06-11T12:10:45Z",
+        "updated_at": "2024-06-11T12:10:45Z",
+        "message_count": 7,
+        "summary": "Discussion focused on refactoring the authentication module, including restructuring code for modularity, improving error handling, and updating dependencies. Approval for a new interface was recommended, and the implementation of comprehensive tests was suggested."
+      },
+      "sessions_list": [],
+      "message": "Session 'auth-module-refactor' saved successfully with a summary of the changes discussed.",
+      "conversation_history": [
+        {
+          "role": "user",
+          "content": "Save current session with name 'auth-module-refactor' and generate a summary of the changes discussed",
+          "timestamp": "2024-06-11T12:10:45Z"
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "Session Manager Agent",
+      "timestamp": "2024-06-11T12:10:45Z",
+      "command_type": "save"
+    }
+  },
+  "test_passed": true
+}

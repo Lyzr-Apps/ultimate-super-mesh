@@ -1,0 +1,72 @@
+{
+  "agent_name": "Code Executor Agent",
+  "agent_id": "696105a7c57d451439d4bcd3",
+  "agent_purpose": "assistant",
+  "description": "Returns code execution results including file modifications, command outputs, validation errors, and diff previews",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "operation": "string",
+      "execution_status": "string",
+      "files_modified": [
+        "any"
+      ],
+      "command_output": "string",
+      "validation_errors": [
+        "string"
+      ],
+      "diff_preview": "string",
+      "execution_summary": "string",
+      "requires_confirmation": "boolean"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string",
+      "command_type": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "operation": "validate",
+      "execution_status": "failed",
+      "files_modified": [],
+      "command_output": "",
+      "validation_errors": [
+        "No code diff or proposed file changes provided for validation. Please upload or specify the changes you want to apply to the login function."
+      ],
+      "diff_preview": "",
+      "execution_summary": "Validation failed. No changes to validate or execute.",
+      "requires_confirmation": false
+    },
+    "metadata": {
+      "agent_name": "Code Executor Agent",
+      "timestamp": "2024-06-13T21:56:24Z",
+      "command_type": "validate"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-09T13:42:56.571258",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "operation": "validate",
+      "execution_status": "failed",
+      "files_modified": [],
+      "command_output": "",
+      "validation_errors": [
+        "No code diff or proposed file changes provided for validation. Please upload or specify the changes you want to apply to the login function."
+      ],
+      "diff_preview": "",
+      "execution_summary": "Validation failed. No changes to validate or execute.",
+      "requires_confirmation": false
+    },
+    "metadata": {
+      "agent_name": "Code Executor Agent",
+      "timestamp": "2024-06-13T21:56:24Z",
+      "command_type": "validate"
+    }
+  },
+  "test_passed": true
+}
